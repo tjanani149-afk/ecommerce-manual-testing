@@ -2,8 +2,7 @@
 
 **Application Under Test:** https://www.saucedemo.com/ (a public demo site for testing practice)
 
-**Project status:** In progress. No test cases have been executed yet.
-
+**Project status:** In progress. 
 ## Folders
 | Folder | Contents |
 |---|---|
