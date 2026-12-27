@@ -1,1 +1,8 @@
 Test Case ID,Module,Test Scenario,Test Steps,Test Data,Expected Result,Actual Result,Status,Priority
+Test Case ID,Module,Test Scenario,Test Steps,Test Data,Expected Result,Actual Result,Status,Priority
+TC_LOGIN_001,Login,Valid login,Enter valid details and click Login,standard_user / secret_sauce,Products page opens,,Not Run,High
+TC_LOGIN_002,Login,Invalid credentials,"Open SauceDemo, enter wrong username/password, click Login",Invalid username/password (values not recorded),Login blocked with error message,Epic sadface: Username and password do not match any user in this service,Pass,High
+TC_LOGIN_003,Login,Locked out user,Enter details and click Login,locked_out_user / secret_sauce,Locked out error shown,,Not Run,High
+TC_LOGIN_004,Login,Empty fields,Click Login with both fields empty,None,Username required error,,Not Run,Medium
+TC_LOGIN_005,Login,Empty password,Enter username only and click Login,standard_user,Password required error,,Not Run,Medium
+TC_CHECKOUT_001,Checkout,Order with three items,"Login, add 3 items, open cart, Checkout, enter details, Continue, Finish","Backpack, Bike Light, Bolt T-Shirt",Order completes; item total plus tax equals final total,Order completed; $55.97 + $4.48 = $60.45,Pass,High
