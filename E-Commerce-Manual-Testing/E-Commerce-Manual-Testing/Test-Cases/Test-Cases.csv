@@ -1,5 +1,4 @@
 Test Case ID,Module,Test Scenario,Test Steps,Test Data,Expected Result,Actual Result,Status,Priority
-Test Case ID,Module,Test Scenario,Test Steps,Test Data,Expected Result,Actual Result,Status,Priority
 TC_LOGIN_001,Login,Valid login,Enter valid details and click Login,standard_user / secret_sauce,Products page opens,,Not Run,High
 TC_LOGIN_002,Login,Invalid credentials,"Open SauceDemo, enter wrong username/password, click Login",Invalid username/password (values not recorded),Login blocked with error message,Epic sadface: Username and password do not match any user in this service,Pass,High
 TC_LOGIN_003,Login,Locked out user,Enter details and click Login,locked_out_user / secret_sauce,Locked out error shown,,Not Run,High
