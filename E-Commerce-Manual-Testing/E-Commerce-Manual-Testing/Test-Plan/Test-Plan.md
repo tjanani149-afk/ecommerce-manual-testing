@@ -1,6 +1,5 @@
 # Test Plan
-
-Status: # Test Plan: SauceDemo
+ SauceDemo
 
 **Objective:** Verify the main shopping functions of SauceDemo.
 
