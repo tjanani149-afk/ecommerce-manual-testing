@@ -1,1 +1,5 @@
 Req ID,Requirement,Scenario ID,Test Case IDs,Execution Status,Bug IDs
+Req ID,Requirement,Scenario ID,Test Case IDs,Execution Status,Bug IDs
+REQ_001,Invalid credentials must be rejected,TS_LOGIN,TC_LOGIN_002,Pass,
+REQ_002,Order total must equal item total plus tax,TS_CHECKOUT,TC_CHECKOUT_001,Pass,
+REQ_003,A removed item must no longer appear in the cart,TS_CART,TC_CART_001,Pass,
