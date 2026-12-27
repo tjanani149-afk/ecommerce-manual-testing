@@ -6,3 +6,4 @@ TC_LOGIN_003,Login,Locked out user,Enter details and click Login,locked_out_user
 TC_LOGIN_004,Login,Empty fields,Click Login with both fields empty,None,Username required error,,Not Run,Medium
 TC_LOGIN_005,Login,Empty password,Enter username only and click Login,standard_user,Password required error,,Not Run,Medium
 TC_CHECKOUT_001,Checkout,Order with three items,"Login, add 3 items, open cart, Checkout, enter details, Continue, Finish","Backpack, Bike Light, Bolt T-Shirt",Order completes; item total plus tax equals final total,Order completed; $55.97 + $4.48 = $60.45,Pass,High
+TC_CART_001,Cart,Remove item from cart,"Login, add an item, click Remove",One product,Item is removed from cart,Item was removed,Pass,High
